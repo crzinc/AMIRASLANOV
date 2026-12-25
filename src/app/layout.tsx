@@ -9,13 +9,12 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "AMIRASLANOV — Web • Mobile • CRM • SaaS под ключ",
+  title: "Амир Амирасланов: приложения и сайты",
   description:
-    "Амир Амирасланов — разработка веб-приложений, мобильных приложений, CRM и SaaS под ключ. MVP за 14–21 день. RU / AZ / EN.",
+    "Студент-мехатроник из Баку. Делаю YoldashMoto, Control Academy и Agon, беру заказы на сайты и приложения.",
   openGraph: {
-    title: "AMIRASLANOV — приложения, которые приносят деньги",
-    description:
-      "Web • Mobile • CRM • SaaS под ключ. Прототип и смета за 24 часа. Quvex, FoodSavory.",
+    title: "Амир Амирасланов: приложения и сайты",
+    description: "Мои проекты и заказ сайта для бизнеса в Баку.",
     type: "website",
   },
 };
